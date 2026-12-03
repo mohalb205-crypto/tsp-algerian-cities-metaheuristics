@@ -1,0 +1,7 @@
+Méthode,Distance (km),Temps (s),Écart au meilleur (%)
+Recherche aléatoire,3695.36,1.65,58.66
+Recherche locale (2-opt steepest + restarts),2329.15,0.64,0.0
+Hill climbing (+ restarts),2329.15,3.94,0.0
+Recuit simulé,2329.15,1.87,0.0
+Tabu search,2329.15,1.15,0.0
+Algorithme génétique,2347.61,3.73,0.79
